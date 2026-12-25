@@ -3,6 +3,7 @@
 One results-monitoring system for the program, from the entry form to interactive Excel and Power BI dashboards. It covers three projects: INECO (economic inclusion), QUALTRAV (quality of work) and REZSOINE (reconstruction of the disaster-affected area).
 
 - **Program:** Moroccan-Belgian bilateral cooperation program 2024–2029, Enabel, Morocco
+- **My role:** Project Lead for the whole process, from design to dashboards
 - **Tools and methods:** Power BI · Excel · Microsoft Forms · SharePoint · Power Automate · Theory of change · Data modeling · Impact, outcome and output indicators · Results monitoring · Design thinking
 - **Author:** [Mohamed Taarabet](https://mohamedtaarabet.github.io/)
 
@@ -20,7 +21,7 @@ Project teams, to record and follow their activities. Program managers, to repor
 
 ## What I did
 
-I supported monitoring, evaluation and learning for the program from 2024 to 2026. I ran design sessions with stakeholders, designed the data model and the forms, structured the databases, built the Excel and Power BI dashboards and presented the results to the teams.
+I was Project Lead for the whole process. I supported monitoring, evaluation and learning for the program from 2024 to 2026. I ran design sessions with stakeholders, designed the data model and the forms, structured the databases, built the Excel and Power BI dashboards and presented the results to the teams.
 
 ## Result
 
@@ -112,7 +113,7 @@ Un dispositif unique de suivi des résultats du programme, du formulaire de sais
 
 **Qui l’utilise :** Les équipes de projet, pour enregistrer et suivre leurs activités. Les responsables du programme, pour rendre compte et décider. Les évaluateurs, qui s’appuient sur les mêmes données pour les évaluations finales et d’impact.
 
-**Ce que j’ai fait :** J’ai appuyé le suivi, l’évaluation et l’apprentissage du programme de 2024 à 2026. J’ai animé des ateliers de conception avec les parties prenantes, conçu le modèle de données et les formulaires, structuré les bases de données, construit les tableaux de bord Excel et Power BI et présenté les résultats aux équipes.
+**Ce que j’ai fait :** J’étais chef de projet (Project Lead) pour tout le processus. J’ai appuyé le suivi, l’évaluation et l’apprentissage du programme de 2024 à 2026. J’ai animé des ateliers de conception avec les parties prenantes, conçu le modèle de données et les formulaires, structuré les bases de données, construit les tableaux de bord Excel et Power BI et présenté les résultats aux équipes.
 
 **Résultat :** Un seul dispositif couvre les activités des trois projets. Les équipes suivent les indicateurs et les détaillent par partenaire, zone, secteur ou genre. Dans Power BI, elles voient aussi où se trouvent les sites et comment ils se répartissent entre les provinces.
 
